@@ -1,0 +1,60 @@
+[submodule "skills/motion-design-skill"]
+	path = skills/motion-design-skill
+	url = https://github.com/LottieFiles/motion-design-skill
+[submodule "skills/motion"]
+	path = skills/motion
+	url = https://github.com/motiondivision/motion
+[submodule "skills/remotion-skills"]
+	path = skills/remotion-skills
+	url = https://github.com/remotion-dev/skills
+[submodule "skills/hairline"]
+	path = skills/hairline
+	url = https://github.com/lucasmarkes/hairline
+[submodule "skills/anatomy"]
+	path = skills/anatomy
+	url = https://github.com/wheresryan22/anatomy
+[submodule "skills/anatomy-reveal-skill"]
+	path = skills/anatomy-reveal-skill
+	url = https://github.com/annnguyentt/anatomy-reveal-skill
+[submodule "3d/blender"]
+	path = 3d/blender
+	url = https://github.com/blender/blender
+[submodule "3d/three.js"]
+	path = 3d/three.js
+	url = https://github.com/mrdoob/three.js
+[submodule "3d/react-three-rapier"]
+	path = 3d/react-three-rapier
+	url = https://github.com/pmndrs/react-three-rapier
+[submodule "3d/react-postprocessing"]
+	path = 3d/react-postprocessing
+	url = https://github.com/pmndrs/react-postprocessing
+[submodule "fx/three.quarks"]
+	path = fx/three.quarks
+	url = https://github.com/Alchemist0823/three.quarks
+[submodule "fx/tweakpane"]
+	path = fx/tweakpane
+	url = https://github.com/cocopon/tweakpane
+[submodule "motion/gsap"]
+	path = motion/gsap
+	url = https://github.com/greensock/GSAP
+[submodule "motion/remotion"]
+	path = motion/remotion
+	url = https://github.com/remotion-dev/remotion
+[submodule "motion/manim"]
+	path = motion/manim
+	url = https://github.com/ManimCommunity/manim
+[submodule "motion/lottie-web"]
+	path = motion/lottie-web
+	url = https://github.com/airbnb/lottie-web
+[submodule "sound-export/openverse"]
+	path = sound-export/openverse
+	url = https://github.com/WordPress/openverse
+[submodule "sound-export/librosa"]
+	path = sound-export/librosa
+	url = https://github.com/librosa/librosa
+[submodule "sound-export/whisperx"]
+	path = sound-export/whisperx
+	url = https://github.com/m-bain/whisperX
+[submodule "sound-export/ffmpeg"]
+	path = sound-export/ffmpeg
+	url = https://github.com/FFmpeg/FFmpeg
