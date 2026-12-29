@@ -1,0 +1,11 @@
+name: "social_publishing_series_status_check"
+title: "Check Series Upload Status Live"
+description: "Check the live source folder and destination, including scheduled episodes, before reporting or uploading a video series batch, so newer episodes are not missed or uploaded twice."
+category: "Media"
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active

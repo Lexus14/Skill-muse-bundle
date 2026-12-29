@@ -1,0 +1,11 @@
+name: "email_management_identifier_search_variants"
+title: "Search Mail for an Identifier in Every Format"
+description: "Find which mailbox holds a phone number or other identifier by searching its formatted variants across all mailbox classes and treating truncated sweeps as inconclusive before reporting it missing."
+category: "Communication"
+include_in_prompt: false
+amends:
+  skill: email_management
+  reviewed_revision: aba9e13b30f4de63ceebb1f51201535217ca76b9bd03475f507abe19a4123dc7
+skill_improvement:
+  managed: true
+  status: active

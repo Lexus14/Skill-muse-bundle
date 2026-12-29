@@ -1,0 +1,8 @@
+name: "multi_site_free_claim_preflight"
+title: "Preflight Free Offer Claims"
+description: "Check the real claim path before claiming a free subdomain, trial, credit or partner promo on one site or several at once, including klaim semua, buat akun semua and bantu klaim requests, so eligibility, who gets billed, login cards and personal data requests are settled before any number, PIN or card is asked for."
+category: "Privacy"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,11 @@
+name: "file_hosting_phone_download_link"
+title: "Deliver Phone Packages by the Usual Download Link"
+description: "Deliver a phone installable package by the download link route the user already uses, fitting large or many-file packages to it instead of switching hosts or splitting approvals."
+category: "Creation"
+include_in_prompt: false
+amends:
+  skill: file_hosting
+  reviewed_revision: 7deea89396e2400a9c6a2c67d2db7dad2414e94ef3dc0e8407946b47342ddfab
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,11 @@
+name: "custom_connector_setup_multiple_credentials"
+title: "Set Up Credentials One Card at a Time"
+description: "Sequence and label secure credential cards when one task needs several similar keys or tokens or reuses one credential across several hosts, so the right value is pasted once and its identity verified before deployment."
+category: "Privacy"
+include_in_prompt: false
+amends:
+  skill: custom_connector_setup
+  reviewed_revision: b0c54815a340a99e8eb59eaa7b5133f94ca28272199f4d0e9cffa5186e068fa7
+skill_improvement:
+  managed: true
+  status: active

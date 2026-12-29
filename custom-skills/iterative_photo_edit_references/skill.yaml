@@ -1,0 +1,8 @@
+name: "iterative_photo_edit_references"
+title: "Iterate Photo Edit References Without Losing the Original"
+description: "Edit a supplied photo into numbered reference variants and correct them across rounds while keeping the original angle, surroundings, and requested element placement verifiable."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: "phone_game_mod_packages"
+title: "Build and Troubleshoot Phone Game Mod Packages"
+description: "Build, deliver, and troubleshoot game mod packages the user installs and tests on their phone, and read their gameplay screenshots accurately when a mission or cheat question follows."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

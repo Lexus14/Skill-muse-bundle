@@ -1,0 +1,8 @@
+name: "phone_browser_game_iteration"
+title: "Iterate a Phone Game Without Trapping the Player"
+description: "Build and fix a playable phone game the user tests on their phone, whether a browser build or an engine export such as a Godot web build and signed Android APK, following their design review order and verifying portrait or landscape orientation, touch ownership, first screen rendering, screenshots, audio, panels, install and overwrite behavior and the deployed version before calling a fix done."
+category: "Creation"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
